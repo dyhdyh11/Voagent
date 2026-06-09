@@ -1,4 +1,4 @@
-# AIFriends 项目技术梳理
+# Voagent 项目技术梳理
 
 ## 1. 文档目的
 
@@ -16,7 +16,7 @@
 
 ## 2. 项目概览
 
-AIFriends 是一个角色陪伴型 AI 应用，整体上是一个前后端分离系统：
+Voagent 是一个角色陪伴型 AI 应用，整体上是一个前后端分离系统：
 
 * 前端：`Vue 3 + Vite + Pinia + Vue Router + TailwindCSS + DaisyUI`
 
@@ -479,4 +479,4 @@ TTS 返回的是音频流，后端把音频片段转 Base64 推给前端。
 
 ## 18. 一句话总结
 
-当前仓库中的 AIFriends，本质上是一个 `Vue + Django + LangGraph` 驱动的角色陪伴应用：它通过 `ChatGraph` 完成轻量工具调用式对话，通过 `MemoryGraph` 做长期记忆摘要，通过 LanceDB 预留 RAG 能力，并通过外部 ASR/TTS/voice-enrollment 服务打通了语音交互与音色复用能力
+当前仓库中的 Voagent，本质上是一个 `Vue + Django + LangGraph` 驱动的角色陪伴应用：它通过 `ChatGraph` 完成轻量工具调用式对话，通过 `MemoryGraph` 做长期记忆摘要，通过 LanceDB 预留 RAG 能力，并通过外部 ASR/TTS/voice-enrollment 服务打通了语音交互与音色复用能力
